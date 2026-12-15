@@ -728,7 +728,7 @@ html.js .exp-media .arch{clip-path:none}
 .failed .embed-fb{display:flex}
 .failed iframe{display:none}
 /* marquee */
-@media(prefers-reduced-motion:no-preference){.marquee-track{animation:scrollX 40s linear infinite}}
+.marquee{overflow:hidden}.marquee-track{animation:scrollX 22s linear infinite !important;will-change:transform}
 /* serviços */
 .svc-tabs,.gal-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .svc-tab,.gal-tab{padding:10px 8px;font-size:.76rem;letter-spacing:.1em;text-align:center;min-height:46px;display:flex;align-items:center;justify-content:center}
