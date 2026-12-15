@@ -1198,7 +1198,7 @@ html.js .exp-media .arch{clip-path:none}
           </div>
         </div>
         <div class="map-wrap reveal right"><div class="map-frame">
-          <iframe title="Mapa: Beull's Cabeleireiros, Rua João Cordeiro, 675, Centro, Fortaleza" src="https://www.google.com/maps?q=Rua%20Jo%C3%A3o%20Cordeiro%2C%20675%20-%20Centro%2C%20Fortaleza%20-%20CE%2C%2060110-300&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <iframe title="Mapa: Beull's Cabeleireiros, Rua João Cordeiro, 675, Centro, Fortaleza" data-src="https://www.google.com/maps?q=Rua%20Jo%C3%A3o%20Cordeiro%2C%20675%20-%20Centro%2C%20Fortaleza%20-%20CE%2C%2060110-300&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
         <a class="map-cap" href="https://www.google.com/maps/search/?api=1&amp;query=Beull%27s+Cabeleireiros+Rua+Jo%C3%A3o+Cordeiro+675+Centro+Fortaleza+CE" target="_blank" rel="noopener">Mapa: Beull's Cabeleireiros, Rua João Cordeiro, 675 — abrir a ficha no Google Maps ↗</a></div>
       </div>
@@ -1997,5 +1997,5 @@ html.js .exp-media .arch{clip-path:none}
   onScroll();
 })();
 </script>
-</body>
+<script>document.addEventListener("DOMContentLoaded",function(){var f=document.querySelectorAll("iframe[data-src]");if(!("IntersectionObserver" in window)){f.forEach(function(x){x.src=x.dataset.src});return}var o=new IntersectionObserver(function(e){e.forEach(function(en){if(en.isIntersecting){en.target.src=en.target.dataset.src;o.unobserve(en.target)}})},{rootMargin:"600px"});f.forEach(function(x){o.observe(x)})});</script></body>
 </html>
